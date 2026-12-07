@@ -1,0 +1,19 @@
+{
+ "cfg": {
+  "arch": "resnet18",
+  "pretrained": true,
+  "img_size": 160,
+  "epochs": 6,
+  "batch": 64,
+  "lr": 0.0005,
+  "wd": 0.0001,
+  "tweedie_p": 1.2,
+  "aux_weight": 0.3,
+  "n_folds": 5,
+  "seed": 42,
+  "tta": 2
+ },
+ "oof_rmse": 0.6139672566769636,
+ "const_rmse": 1.0922479142804056,
+ "test_images": 10000
+}

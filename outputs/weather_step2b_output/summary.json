@@ -1,0 +1,15 @@
+{
+ "cfg": {
+  "img_size": 160,
+  "batch": 64,
+  "pca": {
+   "resnet18": 128,
+   "efficientnet_b0": 96
+  },
+  "pretrained": true
+ },
+ "train_tiles": 40000,
+ "test_tiles": 10000,
+ "features": 224,
+ "device": "mps"
+}

@@ -1,0 +1,169 @@
+{
+ "constant (training mean)": {
+  "scene_cv": 1.0922342610960598,
+  "last_2_months": 0.7812882660815902,
+  "unseen_columns": 1.0972739731956669
+ },
+ "A: hand features + scene context": {
+  "scene_cv": 0.5550031581264525,
+  "last_2_months": 0.6109142037383136,
+  "unseen_columns": 0.8302495911375533,
+  "may_june_tiles_of_scene_cv": 0.5240782680371489
+ },
+ "A': A + dark-cloud features": {
+  "scene_cv": 0.5277204036555994,
+  "last_2_months": 0.5869119183531982,
+  "unseen_columns": 0.8018688691671064,
+  "may_june_tiles_of_scene_cv": 0.5087807958758285
+ },
+ "A' without tiles-per-scene (final feature model)": {
+  "scene_cv": 0.5330851175556258,
+  "last_2_months": 0.5950985928693755,
+  "unseen_columns": 0.8071318355013688,
+  "may_june_tiles_of_scene_cv": 0.5020409154345469
+ },
+ "CNN run 1 alone (ResNet-18, 160 px)": {
+  "scene_cv": 0.6139672572962567,
+  "may_june_tiles_of_scene_cv": 0.5908235713079376
+ },
+ "CNN run 3 alone (ResNet-34, 256 px)": {
+  "scene_cv": 0.5330487870615612,
+  "may_june_tiles_of_scene_cv": 0.4378181265675966
+ },
+ "v2: 0.6 A + 0.4 CNN run 1": {
+  "scene_cv": 0.5077966401648583,
+  "may_june_tiles_of_scene_cv": 0.46355362854564613
+ },
+ "v3: 0.45 A' + 0.55 CNN run 3": {
+  "scene_cv": 0.46994470480662465,
+  "may_june_tiles_of_scene_cv": 0.3705718187474457
+ },
+ "FINAL: 0.45 A' (no tiles-per-scene) + 0.55 CNN run 3": {
+  "scene_cv": 0.4722461263485677,
+  "may_june_tiles_of_scene_cv": 0.372044584414512
+ },
+ "blend_weight_grid_final": [
+  {
+   "w_features": 0.0,
+   "scene_cv": 0.5330487870615612,
+   "may_june": 0.4378181265675966
+  },
+  {
+   "w_features": 0.05,
+   "scene_cv": 0.5219277881162101,
+   "may_june": 0.4233990155606481
+  },
+  {
+   "w_features": 0.1,
+   "scene_cv": 0.5117728160654771,
+   "may_june": 0.41045533658623895
+  },
+  {
+   "w_features": 0.15,
+   "scene_cv": 0.5026424247463886,
+   "may_june": 0.39913065882534066
+  },
+  {
+   "w_features": 0.2,
+   "scene_cv": 0.49459335992500003,
+   "may_june": 0.38956620082395393
+  },
+  {
+   "w_features": 0.25,
+   "scene_cv": 0.48767916589137117,
+   "may_june": 0.3818942384513006
+  },
+  {
+   "w_features": 0.3,
+   "scene_cv": 0.48194868880694924,
+   "may_june": 0.37623056285743106
+  },
+  {
+   "w_features": 0.35,
+   "scene_cv": 0.4774445528819058,
+   "may_june": 0.3726667492835536
+  },
+  {
+   "w_features": 0.4,
+   "scene_cv": 0.47420170407338214,
+   "may_june": 0.3712632733559212
+  },
+  {
+   "w_features": 0.45,
+   "scene_cv": 0.4722461263485677,
+   "may_june": 0.372044584414512
+  },
+  {
+   "w_features": 0.5,
+   "scene_cv": 0.47159383392065934,
+   "may_june": 0.37499702661382717
+  },
+  {
+   "w_features": 0.55,
+   "scene_cv": 0.47225022728250404,
+   "may_june": 0.38007000628053605
+  },
+  {
+   "w_features": 0.6,
+   "scene_cv": 0.4742098720823917,
+   "may_june": 0.3871801801574986
+  },
+  {
+   "w_features": 0.65,
+   "scene_cv": 0.4774567216283075,
+   "may_june": 0.3962178903928119
+  },
+  {
+   "w_features": 0.7,
+   "scene_cv": 0.4819647621054211,
+   "may_june": 0.40705476775944843
+  },
+  {
+   "w_features": 0.75,
+   "scene_cv": 0.4876990213546163,
+   "may_june": 0.4195514196995378
+  },
+  {
+   "w_features": 0.8,
+   "scene_cv": 0.4946168533165818,
+   "may_june": 0.4335643506054526
+  },
+  {
+   "w_features": 0.85,
+   "scene_cv": 0.5026693947068737,
+   "may_june": 0.44895160205504214
+  },
+  {
+   "w_features": 0.9,
+   "scene_cv": 0.5118030888933592,
+   "may_june": 0.46557693068652034
+  },
+  {
+   "w_features": 0.95,
+   "scene_cv": 0.5219611823327708,
+   "may_june": 0.4833125886163156
+  },
+  {
+   "w_features": 1.0,
+   "scene_cv": 0.5330851175556258,
+   "may_june": 0.5020409154345469
+  }
+ ],
+ "bootstrap": {
+  "A' - A (scene CV)": {
+   "mean": -0.026459775361265293,
+   "p05": -0.046579883958804566,
+   "p95": -0.007927169714774945
+  },
+  "FINAL - v2 (scene CV)": {
+   "mean": -0.03476383014854406,
+   "p05": -0.06896974535783182,
+   "p95": -0.005481571883084257
+  },
+  "A' without tiles-per-scene - A'": {
+   "mean": 0.005416951091468728,
+   "p05": -0.002838415364062984,
+   "p95": 0.013866254974026444
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "final": true,
+ "rows": 10993,
+ "placeholders": 0,
+ "public_tiles": 10000,
+ "hidden_tiles": 993,
+ "checks": {
+  "cap": 48.08073269,
+  "cnn_tiles_capped": 7,
+  "cnn_max_before_cap": 217.496,
+  "hidden_feature_model": {
+   "mean": 0.7675,
+   "p90": 1.566,
+   "p99": 15.218,
+   "max": 25.7
+  },
+  "hidden_cnn": {
+   "mean": 1.8704,
+   "p90": 4.426,
+   "p99": 33.502,
+   "max": 48.081
+  },
+  "public_feature_model": {
+   "mean": 0.0533,
+   "p90": 0.041,
+   "p99": 1.159,
+   "max": 11.107
+  },
+  "public_cnn": {
+   "mean": 0.0624,
+   "p90": 0.051,
+   "p99": 1.324,
+   "max": 18.653
+  },
+  "hidden_corr_models": 0.861
+ },
+ "public_mean": 0.058331149639390276,
+ "hidden_mean": 1.3741047023310506,
+ "train_mean": 0.1324443724629027,
+ "weights": [
+  0.45,
+  0.55
+ ]
+}

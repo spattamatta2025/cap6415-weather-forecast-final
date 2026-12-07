@@ -1,0 +1,20 @@
+{
+ "cfg": {
+  "pretrained": true,
+  "batch": 64,
+  "lr": 0.0005,
+  "wd": 0.0001,
+  "tweedie_p": 1.2,
+  "aux_weight": 0.3,
+  "n_folds": 5,
+  "run": 3,
+  "arch": "resnet34",
+  "img_size": 256,
+  "epochs": 7,
+  "seed": 11,
+  "tta": 4
+ },
+ "oof_rmse": 0.5330487872193727,
+ "const_rmse": 1.0922479142804056,
+ "test_images": 10000
+}
